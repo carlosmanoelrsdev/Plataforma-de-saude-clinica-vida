@@ -31,5 +31,5 @@
 
 <p>
     Entre em contato por email:
-    <a href="mailto:Carlosmanoelrsdev@outlook.com">Carlosmanoelrsdev@outlook.com</a>
+    <a href="mailto:Carlosmanoeldev@outlook.com">Carlosmanoeldev@outlook.com</a>
 </p>
